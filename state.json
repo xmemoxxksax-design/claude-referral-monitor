@@ -195,7 +195,7 @@
     "48804d15be4c6a6e5a8f1fc94f9835ecf9f6339d1b12e1241515a79768e0bbac": "2026-12-25T22:25:25.834Z",
     "27add3e4924c556fe769905a6b0787aeb3e00c8bea26bf5b7e7e53796c99ae7c": "2026-12-25T22:25:25.834Z"
   },
-  "lastCheckDay": "2026-12-27",
+  "lastCheckDay": "2026-12-28",
   "sources": {
     "available": [
       "NodeLoc",
@@ -212,26 +212,26 @@
   },
   "sourceBackoff": {
     "Linux.do": "2026-12-28T04:49:33.799Z",
-    "Reddit posts": "2026-12-27T23:19:33.799Z",
-    "Reddit comments": "2026-12-27T23:19:33.799Z",
-    "Guest pass directory": "2026-12-27T23:19:33.799Z",
-    "Reddit public keyword search": "2026-12-27T23:19:33.799Z",
-    "X public keyword search": "2026-12-27T23:19:33.799Z"
+    "Reddit posts": "2026-12-28T03:15:29.498Z",
+    "Reddit comments": "2026-12-28T03:15:29.498Z",
+    "Guest pass directory": "2026-12-28T03:15:29.498Z",
+    "Reddit public keyword search": "2026-12-28T03:15:29.498Z",
+    "X public keyword search": "2026-12-28T03:15:29.498Z"
   },
   "searchCredits": {
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "spent": 0,
     "freeRemaining": 1998,
     "resetsAt": "2027-01-01T00:00:00.000Z",
-    "dailyLimit": 399
+    "dailyLimit": 499
   },
   "xSearch": {
     "completedAt": "2026-12-26T11:54:12.414Z"
   },
-  "lastScanAt": "2026-12-27T22:49:33.799Z",
+  "lastScanAt": "2026-12-28T02:45:29.498Z",
   "keywordSearchAt": {
-    "x": "2026-12-27T22:49:33.799Z",
-    "reddit": "2026-12-27T22:49:33.799Z"
+    "x": "2026-12-28T02:45:29.498Z",
+    "reddit": "2026-12-28T02:45:29.498Z"
   },
   "snapshotAt": "2026-12-26T04:55:21.486Z"
 }
