@@ -197,16 +197,16 @@
     "4fe4b4bdb94c9335d5cb26b6282bc6d169d2734912f79b3f77eb0d554a9fee8d": "2026-12-29T20:43:00.229Z",
     "bf34d990316b2beebad3fae86e63f98d17abcd7263e8d1040bb32ab6db83d040": "2026-12-29T20:43:00.229Z"
   },
-  "lastCheckDay": "2026-12-29",
+  "lastCheckDay": "2026-12-30",
   "sources": {
     "available": [
       "NodeLoc",
-      "Hacker News",
-      "X public keyword search"
+      "Hacker News"
     ],
     "unavailable": [
       "Guest pass directory",
       "Linux.do",
+      "X public keyword search",
       "Reddit public keyword search",
       "Reddit posts",
       "Reddit comments"
@@ -214,25 +214,26 @@
   },
   "sourceBackoff": {
     "Linux.do": "2026-12-30T02:42:42.611Z",
-    "Reddit posts": "2026-12-29T21:12:42.611Z",
-    "Reddit comments": "2026-12-29T21:12:42.611Z",
-    "Guest pass directory": "2026-12-29T21:12:42.611Z",
-    "Reddit public keyword search": "2026-12-29T21:12:42.611Z"
+    "Reddit posts": "2026-12-30T02:19:38.591Z",
+    "Reddit comments": "2026-12-30T02:19:38.591Z",
+    "Guest pass directory": "2026-12-30T02:19:38.591Z",
+    "Reddit public keyword search": "2026-12-30T02:19:38.591Z",
+    "X public keyword search": "2026-12-30T02:19:38.591Z"
   },
   "searchCredits": {
-    "day": "2026-12-29",
-    "spent": 4,
+    "day": "2026-12-30",
+    "spent": 0,
     "freeRemaining": 1994,
     "resetsAt": "2027-01-01T00:00:00.000Z",
-    "dailyLimit": 666
+    "dailyLimit": 997
   },
   "xSearch": {
     "completedAt": "2026-12-29T20:42:42.611Z"
   },
-  "lastScanAt": "2026-12-29T20:42:42.611Z",
+  "lastScanAt": "2026-12-30T01:49:38.591Z",
   "keywordSearchAt": {
-    "x": "2026-12-29T20:42:42.611Z",
-    "reddit": "2026-12-29T20:42:42.611Z"
+    "x": "2026-12-30T01:49:38.591Z",
+    "reddit": "2026-12-30T01:49:38.591Z"
   },
   "snapshotAt": "2026-12-26T04:55:21.486Z"
 }
